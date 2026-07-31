@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* Couleurs par défaut en mode clair*/
+ --fond-page:#c4c5c7;          
+    --texte-principal: #051a2b;   
+    --fond-boite: #dee0e8;                 
+    --couleur-accent: #0076a3;    
+} 
+
+[data-theme="sombre"] , body.sombre {
+    /* Couleurs qui s'activent en mode sombre */
+    --fond-page:#071227;          
+    --texte-principal:  #b0bcc7;   
+    --fond-boite: #455e8c;    
+    --couleur-accent: #30899b;  
+}
+
+
+body {
+    background-color: var(--fond-page);
+    color: var(--texte-principal);
+    font-family:  'Poppins' , Arial , sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Transition de 0.3s pour changer de couleur en douceur */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+
+    background-color: var(--fond-boite);
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Petite ombre sous le menu */
+}
+
+nav {
+    display: flex;
+    /* Pousse le logo à gauche, le menu au centre, et le bouton à droite */
+    justify-content: space-between;
+ /* Aligne tous les éléments parfaitement au centre verticalement */
+    align-items: center;
+}
+
+.liens-navigation {
+    display: flex;       /* Aligne les puces du menu horizontalement */
+    list-style: none;    /* Retire les petits points noirs des puces (li) */
+    gap: 20px;           /* Crée un espace régulier de 20px entre chaque lien */
+    margin: 0;
+    padding: 0;
+}
+
+.liens-navigation a {
+    color: var(--texte-principal);
+    text-decoration: none; /* Enlève le trait souligné sous les liens */
+    font-weight: bold;
+}
+
+/* Changement de couleur au survol de la souris  */
+.liens-navigation a:hover {
+    color: var(--couleur-accent);
+}
+
+main {
+    max-width: 900px;     /* Empêche le site de s'étaler trop largement sur grand écran */
+    margin: 40px auto;   
+    padding: 0 20px;     
+}
+
+section {
+    margin-bottom: 50px;  
+}
+
+.photo-profile {
+    width: 150px;         /* Fixe la largeur de l'image à 150 pixels */
+    height: 150px;        /* Fixe la hauteur à 150 pixels pour avoir un carré parfait */
+    border-radius: 50%;   /* Transforme le carré en un rond parfait */
+    object-fit: cover;    /* Empêche l'image de se déformer ou de s'écraser dans le rond */
+    display: block;       /* Permet d'appliquer des marges sur l'image */
+    margin: 0 auto 20px;  /* "auto" centre la photo horizontalement au milieu de la page */
+}
+
+/* Centrer les textes de la présentation */
+#about {
+    text-align: center;   
+}
+
+.conteneur-competences {
+    display: flex;
+    flex-direction: column; /* Aligne les compétences les unes sous les autres */
+    gap: 20px;             
+} 
+
+.competences {
+    display: flex;
+    flex-direction: column; /* Met le nom de la compétence au-dessus de sa barre */
+    gap: 8px;
+}
+
+.nom-competence {
+    font-weight: bold;      /* Met le nom de la compétence en gras */
+}
+
+/* La grande boîte grise (Le rail vide) */
+.barre-progression {
+    background-color: var(--fond-boite);
+    border-radius: 10px;     
+    height: 15px;              /* Fixe l'épaisseur de la barre à 15 pixels */
+    overflow: hidden;          /* Sécurité : cache tout ce qui dépasserait du rail arrondi */
+}
+
+
+.niveau-progression {
+    background-color: var(--couleur-accent); 
+    height: 100%;                            /* Prend toute la hauteur (15px) de sa boîte parente */
+    border-radius: 10px;  
+     width: 0;                      /* Commence à 0 */
+    transition: width 1s ease;       /* Animation fluide */
+}
+/*.niveau-50 { width: 50%; }
+.niveau-70 { width: 70%; }
+.niveau-40 { width: 40%; } */
+
+.conteneur-experiences, .conteneur-formation{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+ 
+.carte-experiences, .carte-formation{
+     width: 300px;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px gray;
+    background-color:var(--fond-boite);
+    color: var(--texte-principal);
+}
+.carte-experiences h3, .carte-formation h3 {
+
+
+    background-color: var(--couleur-accent);
+
+}
+
+.conteneur-langues {
+    display: flex;          
+    flex-wrap: wrap;        /* SÉCURITÉ : Permet de passer à la ligne si l'écran est trop petit */
+    gap: 20px;            
+}
+
+.carte-langue {
+    background-color: var(--fond-boite);
+    padding: 20px;
+    border-radius: 8px;
+    /* Divise l'espace pour que les blocs prennent une taille égale */
+    flex: 1 1 calc(30% - 20px); 
+    min-width: 250px;       /* Empêche les boîtes de devenir trop petites et illisibles */
+}
+
+
+form {
+    display: flex;
+    flex-direction: column; /* Aligne les cases du formulaire à la verticale */
+    gap: 15px;              /* Crée un espace de 15px entre chaque case */
+    max-width: 600px;       /* Évite que le formulaire ne soit trop large */
+    margin: 0 auto;         /* Centre le formulaire au milieu de sa section */
+}
+
+form input, form textarea {
+    padding: 12px;
+    background-color: var(--fond-boite);
+    color: var(--texte-principal);
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    height: 120px;
+    resize: none;           /* Interdit à l'utilisateur de déformer la case */
+}
+
+/* Style du bouton envoyer */
+form button {
+    padding: 12px;
+    background-color: var(--couleur-accent); 
+    color: white;                        
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;                         /* Transforme la souris en petite main au survol */
+    transition: background-color 0.2s;
+}
+
+form button:hover {
+    background-color: #005a7d; 
+}
+
+footer {
+    background-color: var(--fond-boite);
+    padding: 30px;
+    text-align: center;     /* Centre tout le texte du bas */
+    margin-top: 60px;       /* Crée un grand espace entre le contenu et le footer */
+}
+
+.liens-sociaux {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+.liens-sociaux a {
+    color: var(--couleur-accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.liens-sociaux a:hover {
+    text-decoration: underline; /* Souligne le lien uniquement au survol de la souris */
+}
+
+.mentions-legales p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: gray;
+}
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+@media (max-width: 768px) {
+    /* 1. On affiche enfin le bouton burger sur mobile */
+    .burger-menu {
+        display: flex;
+    }
+
+    /* 2. On transforme le menu en liste verticale cachée par défaut */
+    .liens-navigation {
+        display: none; 
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: var(--fond-boite);
+        padding: 20px;
+        gap: 15px;
+    }
+
+    /* 3. Quand le menu aura la classe "actif", il va s'afficher */
+    .liens-navigation.actif {
+        display: flex;
+    }
+
+    .carte-experiences, .carte-formation {
+        width: 100%;
+        margin: 0;
+    }
+    .conteneur-langues {
+        flex-direction: column;
+    }
+}
+
+#bouton-retour {
+    position: fixed;      /* Le bouton reste fixe même quand on défile */
+    bottom: 30px;         /* 30px depuis le bas de l'écran */
+    right: 30px;          /* 30px depuis la droite de l'écran */
+    background-color: var(--couleur-accent);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;        /* Caché au début */
+}
+
+/* Cache le bouton burger sur grand écran */
+
+
+/* Dessine les 3 barres horizontales du burger */
+.burger-menu span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--texte-principal);
+    border-radius: 3px;
+    transition: 0.3s; /* Pour une future animation */
+}

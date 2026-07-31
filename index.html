@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawa LY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<header>
+    <nav>
+       
+        <div class="logo">Mon CV </div>
+         <button id="burger-menu" class="burger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+        
+        <!-- Menu de navigation (Liens internes) -->
+        <ul class="liens-navigation">
+            <li><a href="#about">Présentation</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#experiences">Experiances</a></li>
+        </ul>
+        
+        <!-- Bouton pour changer de thème  -->
+        <button id="theme-toggle" >🌙 Mode Sombre</button>
+    </nav>
+</header>
+   
+    <main>
+
+        <!-- SECTION : PRÉSENTATION PERSONNELLE (ABOUT). -->
+        <section id="about">
+            <img src="images/photo-profil.jpg" alt="photo-de-profile" class="photo-profile">
+            <h1>Hawa Ly</h1>
+            <p class="sous-titre">Étudiante en Licence 2 Informatique</p>
+            <p class="institution">Université Iba Der Thiam de Thiès (UIDT)</p>
+            <p class="bio">
+                Passionné par le développement d'applications et les technologies du web. 
+                Actuellement en formation à l'UIDT, je développe mes compétences à travers 
+                des projets concrets en bases de données et en systèmes d'information.
+            </p>
+            <hr>
+
+
+        </section> 
+                <!-- SECTION 2 : PARCOURS ACADÉMIQUE (FORMATION) -->
+        <section id="formation">
+            <h2>Mon Cursus Académique</h2>
+            
+            <!-- 1. Bloc de la Licence 2 (Cursus Actuel) -->
+             <div class="conteneur-formation">
+            <div class="carte-formation">
+                <p class="année">2025 - 2026</p> 
+                <h3>Licence 2 en Informatique</h3>
+                <p class="etablissement">Université Iba Der Thiam de Thiès (UIDT)</p>
+                <p class="diplome">Diplome : En cours...</p> 
+            </div>
+
+            <!-- 2. Bloc de la Licence 1 -->
+            <div class="carte-formation">
+                <p class="année">2024 - 2025</p>
+                <h3>Licence 1 en Informatique</h3>
+                <p class="etablissement">Université Iba Der Thiam de Thiès (UIDT)</p>
+                <p class="diplome">Diplome : Niveau Bac+1</p> 
+            </div>
+
+            <!-- 3. Bloc du Baccalauréat -->
+            <div class="carte-formation">
+                <p class="année">2023 - 2024</p>
+                <h3>Baccalauréat S (Scientifique)</h3> 
+                <p class="etablissement">Lycée Demba Diop de Mbour</p> 
+                <p class="diplome">Diplome : Baccalauréat</p> 
+            </div>
+            </div>
+
+        </section> 
+                <!-- SECTION 3 : COMPÉTENCES -->
+        <section id="competences">
+            
+            <h2>Mes Compétences</h2>
+            
+            <!-- Conteneur global de toutes les compétences -->
+            <div class="conteneur-competences">
+                
+                <div class="competences">
+                    <p class="nom-compétence">Programmation (C, Algorithmique)</p>
+                    <div class="barre-progression">
+                        <div class="niveau-progression niveau-50"></div>
+                    </div>
+                </div>
+
+                <div class="competences">
+                    <span class="nom-compétence">Design Graphique (Flyers, Logos, Affiches)</span>
+                    <div class="barre-progression">
+                        <div class="niveau-progression niveau-70"></div>
+                    </div>
+                </div>
+
+                <div class="competences">
+                    <span class="nom-compétence">Bases de Données ( Modélisation)</span>
+                    <div class="barre-progression">
+                        <div class="niveau-progression niveau-40"></div>
+                    </div>
+                </div>
+
+                <div class="competences">
+                    <span class="nom-compétence">Développement Web (HTML5 / CSS3 / JavaScript)</span>
+                    <div class="barre-progression">
+                        <div class="niveau-progression niveau-50"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section> 
+                <!-- SECTION 4 : EXPÉRIENCES  -->
+        <section id="experiences">
+            
+            <h2>Expériences</h2>
+            
+            <div class="conteneur-experiences">
+                
+                <div class="carte-experiences">
+                    <p class="badge-experience">Projet de groupe (10 personnes)</p>
+                    <h3>Création d'une application pour la Sonatel</h3>
+                    <p class="details-experience">Université Iba Der Thiam de Thiès</p>
+                    <p class="texte-experience">
+                        Avec mon groupe de classe, nous avons conçu une application pour la Sonatel. 
+                        Le projet visait à modéliser un outil permettant à Sonatel de suivre 
+                        et gérer ses employés (identité, poste, service, historique), avec un suivi 
+                        de l'avancement des tâches et projets internes à l'aide d'un diagramme de Gantt. 
+                
+                    </p>
+                </div>
+
+                <div class="carte-experiences">
+                    <p class="badge-experiences">Projet de groupe (10 personnes)</p>
+                    <h3>Création d'une application pour l'Hôpital Le Tropical</h3>
+                    <p class="details-experiences">Université Iba Der Thiam de Thiès</p>
+                    <p class="texte-experiences">
+                        Nous avons travaillé en équipe pour créer une application d'aide pour l'hôpital Le Tropical. 
+                        Ce projet nous a permis d'imaginer une solution informatique simple pour mieux gérer l'arrivée des patients, enregistrer leurs informations et suivre leur dossier médical.
+                    </p>
+                </div>
+
+            </div> 
+
+        </section> 
+                <!-- SECTION 5 : PROJETS RÉALISÉS -->
+        <section id="projets">
+            
+            <h2>Projets Réalisés</h2>
+            
+            <div class="conteneur-projets">
+                
+                <div class="carte-projet">
+                    <h3>Création Graphique Complète pour un Restaurant Imaginaire</h3>
+                    <p class="details-projet">Formation en Ligne</p>
+                    <p class="texte-projet">
+                        J'ai imaginé le concept complet d'un restaurant. J'ai créé moi-même son logo, 
+                        puis j'ai conçu tous les flyers publicitaires : un flyer pour les boissons, un pour les desserts 
+                        et des flyers pour les plats. J'ai également réalisé l'affiche principale représentant l'ambiance et les clients du restaurant.
+                    </p>
+                </div>
+
+                <div class="carte-projet">
+                    <h3>Développement de mon CV Interactif</h3>
+                    <p class="details-projet">Projet Universitaire - UIDT</p>
+                    <p class="texte-projet">
+                        Création complète de ce site internet en codant le HTML5, le CSS3 et le JavaScript. 
+                        Ce projet prouve ma capacité à structurer et organiser proprement une page web.
+                    </p>
+                </div>
+
+            </div>
+
+        </section> 
+                <!-- SECTION 6 : LANGUES -->
+        <section id="langues">
+            
+            <h2>Langues</h2>
+            
+            <div class="conteneur-langues">
+
+                <div class="carte-langue">
+                    <h3>Français</h3>
+                    <p class="niveau-langue">Langue d'enseignement</p>
+                </div>
+
+                <div class="carte-langue">
+                    <h3>Pulaar</h3>
+                    <p class="niveau-langue">Langue maternelle</p>
+                </div>
+                <div class="carte-langue">
+                    <h3>Wolof</h3>
+                    <p class="niveau-langue">Langue nationale la plus parlée au senegal</p>
+                </div>
+
+            </div>
+
+        </section> 
+                <!-- SECTION 7 : CENTRES D'INTÉRÊT  -->
+        <section id="centre-interets">
+            
+            <h2>Centres d'intérêt</h2>
+            
+            <div class="conteneur-interets">
+                
+                <div class="carte-interet">
+                    <h3>Culture Médias & Divertissement</h3>
+                    <p class="texte-interet">Je m'intéresse beaucoup aux émissions télévisées qui mettent en valeur le talent et la réflexion, comme The Voice, Danse avec les stars et Les 12 coups de midi, star académie , fort Boyard , la reine des shopping.</p>
+                </div>
+
+                <div class="carte-interet">
+                    <h3>Sports & Discipline </h3>
+                    <p class="texte-interet">Passionnée par la boxe, j'apprécie ce sport pour la discipline, l'énergie, l'intensité et la force de caractère qu'il dégage.</p>
+                </div>
+
+            </div> 
+
+        </section> 
+                <!-- FORMULAIRE DE CONTACT 
+             Ce formulaire permet au visiteur de m'envoyer un message sans recharger la page. -->
+        <section id="contact">
+            
+            <h2>Contactez-moi</h2>
+            
+            <form id="formulaire-contact">
+                <input type="text" id="nom" placeholder="votre nom complet" required>
+                <input type="email" id="email" placeholder="votre addresse mail" required>
+                <textarea id="message" placeholder="message" required></textarea>
+                <button type="submit">Envoyer moi un message</button>
+            </form>
+            
+            <!-- Cette balise vide servira au JavaScript pour afficher le message de succès ou d'erreur -->
+            <p id="message-statut"></p>
+
+        </section> 
+
+    </main> 
+
+    <footer>
+        
+        <!-- Liens vers mes réseaux professionnels  -->
+        <div class="liens-sociaux">
+            <a href="https://linkedin.com/in/hawa-ly-7914913a5" target="_blank">Mon Profil LinkedIn</a>
+            <a href="https://github.com/hawaly1314" target="_blank">Mon Espace GitHub</a>
+        </div>
+        
+        <div class="mentions-legales">
+            <p>2026 - Licence 2 Informatique - Université Iba Der Thiam de Thiès (UIDT)</p>
+            <p>Tous droits réservés - Conçu en HTML5 / CSS3 / JavaScript natif</p>
+        </div>
+
+    </footer>
+
+     <button id="bouton-retour">⬆️ Haut</button>
+
+     <script src="js/script.js"></script>
+      
+</body>
+</html>
